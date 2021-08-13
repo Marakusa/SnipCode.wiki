@@ -4,4 +4,4 @@
 
 ## Snippet Editor
 - `CTRL+S` Save the snippet
-- `CTRL+Q` Discard changes and close editor
+- `CTRL+W` Discard changes and close editor
